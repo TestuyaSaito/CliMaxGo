@@ -1,0 +1,45 @@
+# Binaries
+climaxgo
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+/bin/
+/dist/
+
+# Test
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Go
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CliMaxGo local data (never commit)
+keystore.enc
+*.enc
+climaxgo.db
+climaxgo.db-journal
+climaxgo.db-wal
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Cache
+cache/

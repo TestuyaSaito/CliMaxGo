@@ -1,0 +1,28 @@
+# CliMaxGo Configuration
+
+network: devnet  # devnet | mainnet-beta
+
+rpc:
+  devnet: "https://api.devnet.solana.com"
+  # mainnet: set CLIMAXGO_RPC_MAINNET env or replace below
+  # mainnet: "https://mainnet.helius-rpc.com/?api-key=YOUR_KEY"
+
+jupiter:
+  api_url: "https://quote-api.jup.ag/v6"
+
+paths:
+  data_dir: "~/.climaxgo"
+  keystore: "~/.climaxgo/keystore.enc"
+  database: "~/.climaxgo/climaxgo.db"
+  image_cache: "~/.climaxgo/cache/images"
+
+trade:
+  default_slippage_bps: 100  # 1%
+  priority_fee:
+    low: 10000       # lamports
+    medium: 50000
+    high: 200000
+
+display:
+  currency: "USD"
+  theme: "dos"  # dos | dark | light
